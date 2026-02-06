@@ -11,7 +11,7 @@ class NoteListScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('My Notes')),
       body: Consumer<NoteViewModel>(
-        builder: (_, viewModel, __) {
+        builder: (_, viewModel, _) {
           if (viewModel.notes.isEmpty) {
             return const Center(
               child: Text('No notes yet. Tap + to create one!'),
